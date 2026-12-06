@@ -51,7 +51,7 @@ SandboxVars = {
     NormalLootFactor = 1.0,
     CommonLootFactor = 2.0,
     AbundantLootFactor = 3.0,
-    Temperature = 3,
+    Temperature = 2,
     Rain = 3,
     ErosionSpeed = 4,
     ErosionDays = 0,
@@ -194,7 +194,7 @@ SandboxVars = {
     },
     ZombieLore = {
         Speed = 4,
-        SprinterPercentage = 15,
+        SprinterPercentage = 6,
         Strength = 2,
         Toughness = 4,
         Transmission = 1,
@@ -224,7 +224,7 @@ SandboxVars = {
         FenceDamageMultiplier = 1.0,
     },
     ZombieConfig = {
-        PopulationMultiplier = 0.65,
+        PopulationMultiplier = 0.4,
         PopulationStartMultiplier = 1.0,
         PopulationPeakMultiplier = 1.5,
         PopulationPeakDay = 28,
