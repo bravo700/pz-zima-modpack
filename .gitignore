@@ -1,0 +1,5 @@
+Saves/
+*.log
+*.zip
+.DS_Store
+logs/
