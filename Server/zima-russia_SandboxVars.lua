@@ -28,7 +28,7 @@ SandboxVars = {
     CannedFoodLootNew = 0.6,
     WeaponLootNew = 0.6,
     RangedWeaponLootNew = 1.2,
-    AmmoLootNew = 0.6,
+    AmmoLootNew = 1.2,
     MechanicsLootNew = 0.6,
     OtherLootNew = 0.8,
     ClothingLootNew = 0.6,
@@ -194,7 +194,7 @@ SandboxVars = {
     },
     ZombieLore = {
         Speed = 4,
-        SprinterPercentage = 6,
+        SprinterPercentage = 0,
         Strength = 2,
         Toughness = 4,
         Transmission = 1,
@@ -231,7 +231,7 @@ SandboxVars = {
         MaxWorldHelicopters = 2,
     },
     ZombieConfig = {
-        PopulationMultiplier = 0.6,
+        PopulationMultiplier = 0.7,
         PopulationStartMultiplier = 1.0,
         PopulationPeakMultiplier = 1.5,
         PopulationPeakDay = 28,
