@@ -74,6 +74,8 @@
 | Доля бегунов | 6% | `ZombieLore.SprinterPercentage = 6` |
 | Множитель опыта | ×2 | `MultiplierConfig.Global = 2.0`, `GlobalToggle = true` |
 | Плотность зомби | 0.7 | `ZombieConfig.PopulationMultiplier` |
+| Машин на карте | нормально (4 из 5) | `CarSpawnRate = 4` |
+| Машин «недавних выживших» | 2 | `RecentlySurvivorVehicles = 2` |
 | PvP | выключен | `zima.ini` |
 | Игроков | 6 | `zima.ini` |
 
