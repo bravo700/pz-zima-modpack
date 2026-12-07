@@ -27,7 +27,7 @@ SandboxVars = {
     SurvivalGearsLootNew = 0.6,
     CannedFoodLootNew = 0.6,
     WeaponLootNew = 0.6,
-    RangedWeaponLootNew = 1.2,
+    RangedWeaponLootNew = 0.8,
     AmmoLootNew = 0.6,
     MechanicsLootNew = 0.6,
     OtherLootNew = 0.8,
@@ -223,8 +223,19 @@ SandboxVars = {
         FenceThumpersRequired = 25,
         FenceDamageMultiplier = 1.0,
     },
+    RDO = {
+        Shifting = 3,
+        KeyboardStart = false,
+    },
+    NyxAviation = {
+        MaxWorldHelicopters = 2,
+    },
+    VFE = {
+        HeavyWeapons = false,
+        PeriodCorrect = true,
+    },
     ZombieConfig = {
-        PopulationMultiplier = 0.7,
+        PopulationMultiplier = 0.6,
         PopulationStartMultiplier = 1.0,
         PopulationPeakMultiplier = 1.5,
         PopulationPeakDay = 28,
