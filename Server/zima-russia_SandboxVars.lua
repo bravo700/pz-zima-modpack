@@ -223,8 +223,15 @@ SandboxVars = {
         FenceThumpersRequired = 25,
         FenceDamageMultiplier = 1.0,
     },
+    RDO = {
+        Shifting = 3,
+        KeyboardStart = false,
+    },
+    NyxAviation = {
+        MaxWorldHelicopters = 2,
+    },
     ZombieConfig = {
-        PopulationMultiplier = 0.7,
+        PopulationMultiplier = 0.6,
         PopulationStartMultiplier = 1.0,
         PopulationPeakMultiplier = 1.5,
         PopulationPeakDay = 28,
