@@ -56,6 +56,14 @@
 | FTZ Flying | Система полёта и обслуживания вертолётов | [3825500587](https://steamcommunity.com/workshop/filedetails/?id=3825500587) |
 | FTZ Helicopters | Пилотируемые Hummingbird, Orca и Hellcat с расходом топлива и повреждениями при крушении | [3825500218](https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218) |
 
+| that DAMN Library | Библиотека моделей, нужна всем пакам KI5 | [3171167894](https://steamcommunity.com/sharedfiles/filedetails/?id=3171167894) |
+| '92 AM General M998 + M101A3 Trailer | Американский армейский внедорожник с прицепом | [2642541073](https://steamcommunity.com/sharedfiles/filedetails/?id=2642541073) |
+| '91 Range Rover Classic | Британский внедорожник начала 90-х | [2409333430](https://steamcommunity.com/sharedfiles/filedetails/?id=2409333430) |
+| '90 BMW 3 Series (E30) | Немецкий седан 90-х | [3110913021](https://steamcommunity.com/sharedfiles/filedetails/?id=3110913021) |
+| Trailers! | Дополнительные прицепы | [3330403100](https://steamcommunity.com/sharedfiles/filedetails/?id=3330403100) |
+
+Паки KI5 стоят в `zima-usa` полным набором, в `zima-russia` — только M998 как пробный: карта PR предупреждает о возможных глюках колёс с авто-модами.
+
 FTZ размещает до двух вертолётов на своих штатных площадках в Кентукки. На Project Russia админ может выбрать машину FTZ в меню спавна транспорта. Для запуска двигателя пилот читает руководство из бардачка.
 
 Лут огнестрельного оружия — 1.2 в обеих сборках, боеприпасы тоже 1.2 (поднято с 0.6: с прежним значением оружие лежало без патронов). У VFE отключены тяжёлое оружие и спавн моделей после 1993 года. Attachments UI совместим с Complete Vanilla Firearms Expansion, а для Post Soviet Armory используется Hardpoint.
@@ -93,7 +101,10 @@ FTZ размещает до двух вертолётов на своих шта
 | Скорость зомби | случайная | `ZombieLore.Speed = 4` |
 | Бегуны | выключены | `ZombieLore.SprinterPercentage = 0` |
 | Смерть от заражения | никогда | `ZombieLore.Mortality = 7` |
-| Плотность зомби | 0.6 | `ZombieConfig.PopulationMultiplier` |
+| Плотность зомби | 0.5 | `ZombieConfig.PopulationMultiplier` |
+| Лут холодного оружия | 1.2 | `WeaponLootNew = 1.2` |
+| Лут огнестрела | 1.2 | `RangedWeaponLootNew = 1.2` |
+| Лут патронов | 1.2 | `AmmoLootNew = 1.2` |
 | Множитель опыта | ×2 | `MultiplierConfig.Global = 2.0`, `GlobalToggle = true` |
 | Машин на карте | нормально (4 из 5) | `CarSpawnRate = 4` |
 | Машин «недавних выживших» | 2 | `RecentlySurvivorVehicles = 2` |
@@ -109,7 +120,7 @@ FTZ размещает до двух вертолётов на своих шта
 
 - Brita's Weapon/Armor, Hydrocraft, Paw Low Loot, Cryogenic Winter, вторые карты и любые тайл-моды — конфликтуют с картой PR в `zima-russia`.
 - Другие моды на наркотики (Ted's Drugs, N&C's Narcotics, DrugTime) — дадут дубли предметов и битые рецепты.
-- Моды на машины (KI5 и подобные) — возможны глюки колёс с P.A.R.C.
+- Моды на машины сверх списка выше — возможны глюки колёс с P.A.R.C и конфликты между паками KI5.
 - RV Interior Addon (`3349717941`) — требует полную B41-карту, с демо не запустится.
 - KillCount (`2553809727`) — краши в мультиплеере и конфликт с Bandits NPC.
 - Evolving Traits World (`2914075159`) — тянет KillCount и пока не совместим с мультиплеером.
