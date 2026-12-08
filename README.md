@@ -13,7 +13,7 @@
 | | `zima-russia` | `zima-usa` |
 |---|---|---|
 | Карта | Project Russia beta demo: Дмитров, Сходня, Долгопрудный, Назарово, Черноязёмск | ванильный Кентукки: Muldraugh, West Point, Rosewood, Riverside |
-| Позиций Workshop | 22 | 20 |
+| Позиций Workshop | 22 | 29 |
 | Спавн | только русские города | ванильные города |
 | Файлы | `Server/zima-russia.*` | `Server/zima-usa.*` |
 
@@ -34,6 +34,15 @@
 |---|---|---|
 | Complete Vanilla Firearms Expansion | Расширенный арсенал, складные приклады, ремни, лазеры, глушители и спаренные магазины | [3820580321](https://steamcommunity.com/sharedfiles/filedetails/?id=3820580321) |
 | Attachments UI | Экран обвесов с 3D-превью, слотами, характеристиками и пресетами | [3816324722](https://steamcommunity.com/sharedfiles/filedetails/?id=3816324722) |
+| '91 Range Rover Classic | Британский внедорожник начала 90-х | [2409333430](https://steamcommunity.com/sharedfiles/filedetails/?id=2409333430) |
+| '90 BMW 3 Series (E30) | Немецкий седан 90-х | [3110913021](https://steamcommunity.com/sharedfiles/filedetails/?id=3110913021) |
+| Trailers! | Дополнительные прицепы | [3330403100](https://steamcommunity.com/sharedfiles/filedetails/?id=3330403100) |
+| '85 Chevrolet Caprice / Impala | Гражданские седаны и универсалы, такси и служебные варианты | [3413704851](https://steamcommunity.com/sharedfiles/filedetails/?id=3413704851) |
+| '86 Ford Econoline E-150 | Базовый пакет фургонов | [2870394916](https://steamcommunity.com/sharedfiles/filedetails/?id=2870394916) |
+| '88 Toyota Hilux | Пикап с одинарной или удлинённой кабиной | [3435796523](https://steamcommunity.com/sharedfiles/filedetails/?id=3435796523) |
+| ZombieBuddy | Загрузчик Java-модуля Better Vehicle Dynamics | [3619862853](https://steamcommunity.com/workshop/filedetails/?id=3619862853) |
+| Better Vehicle Dynamics | Сцепление шин на асфальте, снегу и бездорожье, разные характеристики разгона | [3728775267](https://steamcommunity.com/sharedfiles/filedetails/?id=3728775267) |
+| Real Vehicle VFX | Стекло, искры, пыль и обломки при столкновениях, дым повреждённого двигателя | [3788393574](https://steamcommunity.com/sharedfiles/filedetails/?id=3788393574) |
 
 ### Обе сборки
 
@@ -55,18 +64,14 @@
 | Surviving the Storm | На снегу одежда постепенно промокает, а утепление и защита от ветра замедляют намокание | [2971021306](https://steamcommunity.com/sharedfiles/filedetails/?id=2971021306) |
 | FTZ Flying | Система полёта и обслуживания вертолётов | [3825500587](https://steamcommunity.com/workshop/filedetails/?id=3825500587) |
 | FTZ Helicopters | Пилотируемые Hummingbird, Orca и Hellcat с расходом топлива и повреждениями при крушении | [3825500218](https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218) |
-
 | that DAMN Library | Библиотека моделей, нужна всем пакам KI5 | [3171167894](https://steamcommunity.com/sharedfiles/filedetails/?id=3171167894) |
 | '92 AM General M998 + M101A3 Trailer | Американский армейский внедорожник с прицепом | [2642541073](https://steamcommunity.com/sharedfiles/filedetails/?id=2642541073) |
-| '91 Range Rover Classic | Британский внедорожник начала 90-х | [2409333430](https://steamcommunity.com/sharedfiles/filedetails/?id=2409333430) |
-| '90 BMW 3 Series (E30) | Немецкий седан 90-х | [3110913021](https://steamcommunity.com/sharedfiles/filedetails/?id=3110913021) |
-| Trailers! | Дополнительные прицепы | [3330403100](https://steamcommunity.com/sharedfiles/filedetails/?id=3330403100) |
 
-Паки KI5 стоят в `zima-usa` полным набором, в `zima-russia` — только M998 как пробный: карта PR предупреждает о возможных глюках колёс с авто-модами.
+В `zima-usa` Better Vehicle Dynamics даёт умеренное снижение сцепления на мокрой дороге и снегу, мягкое торможение двигателем и влияние груза на разгон. Автоматическая коробка работает по умолчанию. Каждому водителю нужно один раз установить ZombieBuddy по инструкции Workshop и подтвердить загрузку Java-модуля. При ДТП детали получают больше урона, а Real Vehicle VFX добавляет видимые эффекты удара. Деформация кузова в реальном времени требует отдельного экспериментального мода.
 
 FTZ размещает до двух вертолётов на своих штатных площадках в Кентукки. На Project Russia админ может выбрать машину FTZ в меню спавна транспорта. Для запуска двигателя пилот читает руководство из бардачка.
 
-Лут огнестрельного оружия — 1.2 в обеих сборках, боеприпасы тоже 1.2 (поднято с 0.6: с прежним значением оружие лежало без патронов). У VFE отключены тяжёлое оружие и спавн моделей после 1993 года. Attachments UI совместим с Complete Vanilla Firearms Expansion, а для Post Soviet Armory используется Hardpoint.
+Множители холодного оружия, огнестрела и патронов равны 1.2. В прежнем профиле `zima-usa` они были 0.6, 0.8 и 0.6 соответственно. Инструменты, снаряжение для выживания и запчасти в `zima-usa` теперь имеют множитель 1.0. У VFE отключены тяжёлое оружие и спавн моделей после 1993 года. Attachments UI совместим с Complete Vanilla Firearms Expansion, а для Post Soviet Armory используется Hardpoint.
 
 ### Коллекция в Steam Workshop
 
@@ -107,6 +112,7 @@ FTZ размещает до двух вертолётов на своих шта
 | Лут патронов | 1.2 | `AmmoLootNew = 1.2` |
 | Множитель опыта | ×2 | `MultiplierConfig.Global = 2.0`, `GlobalToggle = true` |
 | Машин на карте | нормально (4 из 5) | `CarSpawnRate = 4` |
+| Урон машине при столкновении | высокий в `zima-usa` | `CarDamageOnImpact = 4` |
 | Машин «недавних выживших» | 2 | `RecentlySurvivorVehicles = 2` |
 | Сон | отключён | `SleepAllowed=false`, `SleepNeeded=false` в `.ini` |
 | PvP | выключен | `PVP=false` в `.ini` |
@@ -130,7 +136,7 @@ FTZ размещает до двух вертолётов на своих шта
 
 - **Версия игры.** Смотреть в `~/Zomboid/console.txt` (строка `version=`), а не в `version.txt` — второй может остаться от старого запуска и врать.
 - **Обновления карты ломают сейв.** Перед обновлением модов делать бэкап `Zomboid/Saves` и `Zomboid/Server`. Новые локации появляются только на новом мире.
-- **Смена настроек на сгенерированной карте.** `CarSpawnRate` и лут влияют только на непосещённые чанки: в старых районах машин задним числом не прибавится.
+- **Смена настроек в существующем мире.** Новые модели машин появляются при генерации транспорта, а множители лута применяются к содержимому, которое игре ещё предстоит сгенерировать. Уже сгенерированный транспорт и содержимое контейнеров сохраняются. Респавн лута отключён (`HoursForLootRespawn = 0`).
 - **Все на одной версии.** Клиент другой ветки к серверу не подключится; с 42.21 игра сама предупреждает о несовпадении.
 - **Бегуны — прототип.** Студия включила их в мультиплеере с 42.17 и просит сообщать о проблемах. Если начнётся рассинхрон, снижай процент.
 - **Снег — это погода, а не карта.** Стоит обычная смена погоды (`ClimateCycle = 1`) при очень холодной температуре и дождливом климате — зимой снег идёт часто, но не постоянно. Чтобы снег пошёл сразу при старте сессии, хост вводит `/startrain` в консоли сервера: при минусовой температуре это снегопад. Постоянный снег — `ClimateCycle = 5`, метель — `6`.
