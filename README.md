@@ -13,7 +13,7 @@
 | | `zima-russia` | `zima-usa` |
 |---|---|---|
 | Карта | Project Russia beta demo: Дмитров, Сходня, Долгопрудный, Назарово, Черноязёмск | ванильный Кентукки: Muldraugh, West Point, Rosewood, Riverside |
-| Позиций Workshop | 22 | 29 |
+| Позиций Workshop | 22 | 34 |
 | Спавн | только русские города | ванильные города |
 | Файлы | `Server/zima-russia.*` | `Server/zima-usa.*` |
 
@@ -40,8 +40,13 @@
 | '85 Chevrolet Caprice / Impala | Гражданские седаны и универсалы, такси и служебные варианты | [3413704851](https://steamcommunity.com/sharedfiles/filedetails/?id=3413704851) |
 | '86 Ford Econoline E-150 | Базовый пакет фургонов | [2870394916](https://steamcommunity.com/sharedfiles/filedetails/?id=2870394916) |
 | '88 Toyota Hilux | Пикап с одинарной или удлинённой кабиной | [3435796523](https://steamcommunity.com/sharedfiles/filedetails/?id=3435796523) |
-| ZombieBuddy | Загрузчик Java-модуля Better Vehicle Dynamics | [3619862853](https://steamcommunity.com/workshop/filedetails/?id=3619862853) |
-| Better Vehicle Dynamics | Сцепление шин на асфальте, снегу и бездорожье, разные характеристики разгона | [3728775267](https://steamcommunity.com/sharedfiles/filedetails/?id=3728775267) |
+| '69 Ford Mustang | Базовый пакет с Boss 302, Boss 429 и Mach 1 | [3756938756](https://steamcommunity.com/workshop/filedetails/?id=3756938756) |
+| '70 Chevrolet Chevelle / El Camino | Купе, седаны, универсалы и пикапы Chevrolet | [3766571591](https://steamcommunity.com/workshop/filedetails/?id=3766571591) |
+| '78 Lamborghini Countach | Итальянский спорткар в нескольких вариантах | [3726526329](https://steamcommunity.com/sharedfiles/filedetails/?id=3726526329) |
+| '79 Chevrolet Camaro | Варианты Camaro, включая Z28 и Ghost Camaro | [3703948448](https://steamcommunity.com/workshop/filedetails/?id=3703948448) |
+| '84 Chevrolet Corvette | Chevrolet Corvette поколения C4 | [3684254299](https://steamcommunity.com/workshop/filedetails/?id=3684254299) |
+| '96 Mitsubishi Lancer EVO IV | Lancer Evolution с правым и левым рулём | [3647736504](https://steamcommunity.com/workshop/filedetails/?id=3647736504) |
+| '84 Mercedes-Benz W460 | Первое поколение G-класса с короткой и длинной базой | [2805630347](https://steamcommunity.com/sharedfiles/filedetails/?id=2805630347) |
 | Real Vehicle VFX | Стекло, искры, пыль и обломки при столкновениях, дым повреждённого двигателя | [3788393574](https://steamcommunity.com/sharedfiles/filedetails/?id=3788393574) |
 
 ### Обе сборки
@@ -67,7 +72,7 @@
 | that DAMN Library | Библиотека моделей, нужна всем пакам KI5 | [3171167894](https://steamcommunity.com/sharedfiles/filedetails/?id=3171167894) |
 | '92 AM General M998 + M101A3 Trailer | Американский армейский внедорожник с прицепом | [2642541073](https://steamcommunity.com/sharedfiles/filedetails/?id=2642541073) |
 
-В `zima-usa` Better Vehicle Dynamics даёт умеренное снижение сцепления на мокрой дороге и снегу, мягкое торможение двигателем и влияние груза на разгон. Автоматическая коробка работает по умолчанию. Каждому водителю нужно один раз установить ZombieBuddy по инструкции Workshop и подтвердить загрузку Java-модуля. При ДТП детали получают больше урона, а Real Vehicle VFX добавляет видимые эффекты удара. Деформация кузова в реальном времени требует отдельного экспериментального мода.
+В `zima-usa` используется стандартный урон от ДТП. Real Vehicle VFX добавляет стекло, искры, пыль и обломки в момент удара. Постоянные следы зависят от штатных текстур повреждений конкретной модели. Динамическая деформация кузова из Project Viewpoint требует ZombieBuddy.
 
 FTZ размещает до двух вертолётов на своих штатных площадках в Кентукки. На Project Russia админ может выбрать машину FTZ в меню спавна транспорта. Для запуска двигателя пилот читает руководство из бардачка.
 
@@ -112,7 +117,6 @@ FTZ размещает до двух вертолётов на своих шта
 | Лут патронов | 1.2 | `AmmoLootNew = 1.2` |
 | Множитель опыта | ×2 | `MultiplierConfig.Global = 2.0`, `GlobalToggle = true` |
 | Машин на карте | нормально (4 из 5) | `CarSpawnRate = 4` |
-| Урон машине при столкновении | высокий в `zima-usa` | `CarDamageOnImpact = 4` |
 | Машин «недавних выживших» | 2 | `RecentlySurvivorVehicles = 2` |
 | Сон | отключён | `SleepAllowed=false`, `SleepNeeded=false` в `.ini` |
 | PvP | выключен | `PVP=false` в `.ini` |
